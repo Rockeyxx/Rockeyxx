@@ -1,6 +1,6 @@
 <div align="center">
 
-### Computer Engineer & Systems Enthusiast
+### Computer Engineer
 
 </div>
 
