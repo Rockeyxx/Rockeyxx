@@ -9,8 +9,8 @@
 ###  About Me
 
 - **Focus Areas:** Low level systems programming, Linux daemons, real time architectures, and ML pipelines.
--  **Current Stack:** C/C++, Python, Linux/POSIX environments, and custom developer tooling.
--  **Environment:** Arch Linux, Hyprland, and Neovim / specialized IDE workflows.
+-  **Current Stack:** C, Python, Linux/POSIX environments, and custom developer tooling.
+-  **Environment:** Arch Linux, Hyprland, specialized IDE workflows.
 -  **Ask me about:** OS kernel mechanics, system automation, and networking protocols.
 
 ---
@@ -47,7 +47,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Rockeyxx&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=Rockeyxx&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rockeyxx&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 </div>
