@@ -38,9 +38,8 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[Project-One](https://github.com/YOUR_USERNAME/project-one)** | Low-overhead background daemon for Linux hardware monitoring. | `C`, `Systemd`, `POSIX` |
-| **[Project-Two](https://github.com/YOUR_USERNAME/project-two)** | Deep learning pipeline for biometric pattern verification. | `Python`, `PyTorch` |
-| **[Project-Three](https://github.com/YOUR_USERNAME/project-three)** | Dynamic protocol & tool server for automated agent workflows. | `Python`, `FastMCP` |
+| **[Project-One](https://github.com/Rockeyxx/AJ179-linux-battery)** | Low overhead background daemon for Linux hardware monitoring. | `C`, `Systemd`, `POSIX` |
+| **[Project-Two](https://github.com/Rockeyxx/Signature-Verification-ML-EE499)** | Deep learning pipeline for biometric pattern verification. | `Python`, `PyTorch` |
 
 ---
 
@@ -48,7 +47,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=Rockeyxx&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rockeyxx&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 </div>
