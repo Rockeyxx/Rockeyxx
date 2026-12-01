@@ -39,7 +39,7 @@
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[AJ179-linux-battery](https://github.com/Rockeyxx/AJ179-linux-battery)** | Low overhead background daemon for Linux hardware monitoring. | `C`, `Systemd`, `POSIX` |
-| **[Signature-Verification-ML](https://github.com/Rockeyxx/Signature-Verification-ML-EE499)** | Deep learning pipeline for biometric pattern verification. | `Python`, `PyTorch` |
+| **[Signature-Verification-ML](https://github.com/Rockeyxx/SigVerify)** | Deep learning pipeline for biometric pattern verification. | `Python`, `PyTorch` |
 
 ---
 
