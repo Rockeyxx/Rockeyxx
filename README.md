@@ -11,7 +11,6 @@
 - **Focus Areas:** Low level systems programming, Linux daemons, real time architectures, and ML pipelines.
 -  **Current Stack:** C, Python, Linux/POSIX environments, and custom developer tooling.
 -  **Environment:** Arch Linux, Hyprland, specialized IDE workflows.
--  **Ask me about:** OS kernel mechanics, system automation, and networking protocols.
 
 ---
 
@@ -20,7 +19,7 @@
 <div align="center">
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=c,python,java,linux,bash,arch,git,docker,pytorch,vscode" />
+  <img src="https://skillicons.dev/icons?i=c,python,java,linux,bash,arch,git,pytorch,vscode" />
 </a>
 
 </div>
@@ -30,7 +29,7 @@
 | **Languages** | C, Java, Python, Bash / Shell|
 | **Systems & OS** | Linux Kernel APIs, POSIX, Systemd, Udev, RTOS Concepts |
 | **AI & Compute** | PyTorch, NumPy, Scikit-learn, Computer Vision |
-| **Tools & Workflow** | Git, Docker |
+| **Tools & Workflow** | Git |
 
 ---
 
@@ -38,8 +37,8 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[AJ179-linux-battery](https://github.com/Rockeyxx/AJ179-linux-battery)** | Low overhead background daemon for Linux hardware monitoring. | `C`, `Systemd`, `POSIX` |
-| **[Signature-Verification-ML](https://github.com/Rockeyxx/SigVerify)** | Deep learning pipeline for biometric pattern verification. | `Python`, `PyTorch` |
+| **[AJ179-linux](https://github.com/Rockeyxx/AJ179-linux)** | Low overhead background daemon for Linux hardware monitoring. | `C`, `Systemd`, `POSIX` |
+| **[ٍSigVerify](https://github.com/Rockeyxx/SigVerify)** | Deep learning pipeline for biometric pattern verification. | `Python`, `PyTorch` |
 
 ---
 
