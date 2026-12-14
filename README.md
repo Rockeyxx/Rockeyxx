@@ -1,20 +1,20 @@
 <div align="center">
 
-### Computer Engineer
+### Omar Haddad · Computer Engineer
 
 </div>
 
 ---
 
-###  About Me
+### About Me
 
-- **Focus Areas:** Low level systems programming, Linux daemons, real time architectures, and ML pipelines.
--  **Current Stack:** C, Python, Linux/POSIX environments, and custom developer tooling.
--  **Environment:** Arch Linux, Hyprland, specialized IDE workflows.
+- **Computer Engineering, King Abdulaziz University** (GPA 4.78 / 5.00, graduating Jan 2027)
+- **Focus areas:** machine learning systems, embedded and digital hardware, Linux tooling, applied security.
+- **Environment:** Arch Linux, Hyprland.
 
 ---
 
-###  Tech Stack & Tooling
+### Tech Stack & Tooling
 
 <div align="center">
 
@@ -26,10 +26,10 @@
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | C, Java, Python, Bash / Shell|
-| **Systems & OS** | Linux Kernel APIs, POSIX, Systemd, Udev, RTOS Concepts |
-| **AI & Compute** | PyTorch, NumPy, Scikit-learn, Computer Vision |
-| **Tools & Workflow** | Git |
+| **Languages** | C, Python, Java, Verilog HDL, SQL, Bash |
+| **AI & Data** | PyTorch, NumPy, SciPy, OpenCV, scikit-learn |
+| **Systems & Hardware** | Linux, USB HID / hidraw, Intel FPGAs (Quartus), PIC and ESP32 microcontrollers |
+| **Tools** | Git, SQLite, PyQt5, pytest |
 
 ---
 
@@ -37,8 +37,8 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[AJ179-linux](https://github.com/Rockeyxx/AJ179-linux)** | Low overhead background daemon for Linux hardware monitoring. | `C`, `Systemd`, `POSIX` |
-| **[ٍSigVerify](https://github.com/Rockeyxx/SigVerify)** | Deep learning pipeline for biometric pattern verification. | `Python`, `PyTorch` |
+| **[SigVerify](https://github.com/Rockeyxx/SigVerify)** | Senior design project: handwritten signature verification that fuses a Siamese CNN (scans) and a Siamese BiLSTM (tablet pen data). 1.79% EER, CPU-only, encrypted template storage. | `Python`, `PyTorch`, `PyQt5` |
+| **[aj179-linux](https://github.com/Rockeyxx/aj179-linux)** | Linux tools for the Ajazz AJ179 mouse: battery level in the status bar and device settings over hidraw. On the AUR. | `C`, `Linux` |
 
 ---
 
