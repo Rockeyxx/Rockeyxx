@@ -8,7 +8,7 @@
 
 ### About Me
 
-- **Computer Engineering, King Abdulaziz University** (GPA 4.78 / 5.00, graduating Jan 2027)
+- **Computer Engineering, King Abdulaziz University**
 - **Focus areas:** machine learning systems, embedded and digital hardware, Linux tooling, applied security.
 - **Environment:** Arch Linux, Hyprland.
 
